@@ -9,10 +9,10 @@
 <meta property="og:title" content="Yang He — Digital Portfolio">
 <meta property="og:description" content="AI &amp; Data Engineering Student @ Nanyang Polytechnic">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=1794732485">
+<link rel="stylesheet" href="theme.css?v=1794732485">
+<meta name="theme-color" content="#1f4d43">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -32,7 +32,7 @@
 
     <nav class="site-nav" id="siteNav">
       <a href="index.html"     class="">Home</a>
-      <a href="projects.html" class="">Projects</a>
+      <a href="projects.html" class="">Work</a>
       <a href="about.html"    class="active">About</a>
       <a href="contact.html"  class="">Contact</a>
       <span class="nav-sep"></span>
@@ -68,7 +68,7 @@
 <section class="section">
   <div class="wrap two-col two-col-wide">
     <div class="reveal">
-      <p class="lead">I am a Year 2 student in the Diploma in AI &amp; Data Engineering at Nanyang Polytechnic. My interest sits at the point where raw data becomes something a person can actually use — a forecast, a dashboard, a decision.</p><p class="lead">Across coursework and personal projects I have built end-to-end data pipelines in Python, cleaned and modelled datasets with pandas and SQL, and presented findings to non-technical audiences. I care as much about explaining a result clearly as about getting the result.</p><p class="lead">Outside class I founded and run Singapore Finds, a cross-border buying service that has fulfilled 123 orders, and I now operate an Alibaba.com international storefront. Running a real business taught me to think about cost, customers and reliability — not just code.</p><p class="lead">I am currently looking for an internship in data engineering, data analytics or AI application development where I can contribute to a real production pipeline and learn from an experienced team.</p>
+      <p class="lead">I am a Year 2 student in the Diploma in AI &amp; Data Engineering at Nanyang Polytechnic. My interest sits at the point where raw data becomes something a person can actually use — a forecast, a dashboard, a decision.</p><p class="lead">Across coursework and personal projects I have built end-to-end data pipelines in Python, cleaned and modelled datasets with pandas and SQL, and presented findings to non-technical audiences. I care as much about explaining a result clearly as about getting the result.</p><p class="lead">Outside class I founded and run Singapore Finds, a cross-border buying service that has fulfilled 123 orders. I also run an Alibaba.com storefront selling pure-titanium homeware to overseas buyers, and I design and print 3D-printed pieces on commission. Running real businesses taught me to think about cost, customers and reliability — not just code.</p><p class="lead">I am currently looking for an internship in data engineering, data analytics or AI application development where I can contribute to a real production pipeline and learn from an experienced team.</p>
 
       
       <a class="btn btn-primary" href="Yang_He_CV.pdf" target="_blank" rel="noopener">Download my CV</a>
@@ -112,8 +112,13 @@
       </div>
       
       <div class="skill-group reveal">
-        <h4>Ways of working</h4>
-        <div class="chips"><span class="chip">Agile stand-ups</span><span class="chip">Technical writing</span><span class="chip">Data storytelling</span><span class="chip">Stakeholder demos</span></div>
+        <h4>Making</h4>
+        <div class="chips"><span class="chip">3D modelling</span><span class="chip">Bambu Lab P2S</span><span class="chip">Slicing &amp; print settings</span><span class="chip">Finishing</span></div>
+      </div>
+      
+      <div class="skill-group reveal">
+        <h4>Business</h4>
+        <div class="chips"><span class="chip">Alibaba.com</span><span class="chip">Xiaohongshu</span><span class="chip">Pricing &amp; costing</span><span class="chip">English copywriting</span><span class="chip">Customer service</span></div>
       </div>
       
     </div>
@@ -133,6 +138,24 @@
           <h3>Diploma in AI &amp; Data Engineering</h3>
           <p class="tl-org">Nanyang Polytechnic</p>
           <p>Data Engineering Project, Sensor Data Collection &amp; Analysis, Digital Portfolio &amp; Online Brand.</p>
+        </div>
+      </li>
+      
+      <li class="reveal">
+        <span class="tl-year">Aug 2026 – Present</span>
+        <div class="tl-body">
+          <h3>Alibaba.com storefront — YUBEI Pure Titanium</h3>
+          <p class="tl-org">B2B export of titanium cookware and drinkware</p>
+          <p>Opened under my mother&#39;s company. Designed the store, wrote every English listing and handle buyer replies: 97 enquiries and 3 export orders so far.</p>
+        </div>
+      </li>
+      
+      <li class="reveal">
+        <span class="tl-year">Mar 2026 – Present</span>
+        <div class="tl-body">
+          <h3>3D printing commissions</h3>
+          <p class="tl-org">Bambu Lab P2S, orders through Xiaohongshu</p>
+          <p>Design, print and finish custom pieces; 10 paid commissions since September 2026.</p>
         </div>
       </li>
       
@@ -206,13 +229,13 @@
     <div class="footer-col">
       <h4>Navigate</h4>
       <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
+      <a href="projects.html">Work</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </div>
 
     <div class="footer-col">
-      <h4>Find me online</h4>
+      <h4>Elsewhere</h4>
       
       <a href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
       
@@ -223,8 +246,8 @@
     </div>
   </div>
   <div class="wrap footer-base">
-    <span>&copy; 2026 Yang He. Built with Python &amp; Flask.</span>
-    <span>Open to internships · AY2027/28</span>
+    <span>&copy; 2026 Yang He. Designed and built by me.</span>
+    <span>Open to internship offers for 2027</span>
   </div>
 </footer>
 

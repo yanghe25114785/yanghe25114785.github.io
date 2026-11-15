@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects — Yang He</title>
+<title>Work — Yang He</title>
 <meta name="description" content="AI &amp; Data Engineering Student @ Nanyang Polytechnic. I turn messy, real-world data into clean pipelines, clear dashboards and decisions people can act on.">
 <meta name="author" content="Yang He">
 <meta property="og:title" content="Yang He — Digital Portfolio">
 <meta property="og:description" content="AI &amp; Data Engineering Student @ Nanyang Polytechnic">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=1794732485">
+<link rel="stylesheet" href="theme.css?v=1794732485">
+<meta name="theme-color" content="#1f4d43">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -32,7 +32,7 @@
 
     <nav class="site-nav" id="siteNav">
       <a href="index.html"     class="">Home</a>
-      <a href="projects.html" class="active">Projects</a>
+      <a href="projects.html" class="active">Work</a>
       <a href="about.html"    class="">About</a>
       <a href="contact.html"  class="">Contact</a>
       <span class="nav-sep"></span>
@@ -59,76 +59,29 @@
 
 <section class="page-head">
   <div class="wrap">
-    <p class="eyebrow">Portfolio</p>
-    <h1>Projects</h1>
+    <h1>Work</h1>
     <p class="page-sub">
-      Three projects covering data engineering, analysis and software development.
-      Each case study is structured around the same four questions: what was the
-      problem, what was my role and solution, how did I work, and what changed as
-      a result.
+      The businesses I run come first, then my coursework. Each case study answers the
+      same four questions: what was the problem, what did I do, how did I work, and
+      what changed as a result.
     </p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    
-    <article class="project-row reveal">
-      <a class="row-cover" href="eg2a17-data-engineering.html">
-        <img src="p1-cover.jpg" alt="SiteGuard — Wearable Safety Monitoring for Construction Sites"
-             onerror="this.parentNode.classList.add('cover-missing');this.remove();">
-        <span class="cover-fallback">01</span>
-      </a>
-      <div class="row-body">
-        <p class="project-context">EG2A17 Data Engineering Project · Nanyang Polytechnic &nbsp;·&nbsp; Jun – Aug 2026</p>
-        <h2><a href="eg2a17-data-engineering.html">SiteGuard — Wearable Safety Monitoring for Construction Sites</a></h2>
-        <p class="project-summary">A wearable sensor system that detects falls from height, slip-trip-falls and near misses on a construction site, and puts each worker&#39;s live status in front of a supervisor within seconds of an incident.</p>
-
-        <dl class="mini-facts">
-          <div><dt>Problem</dt><dd>Falls from height and slip-trip-falls remain the leading causes of injury in Singapore&#39;s construction sector. Our brief — adapted from the IMDA Open Innovation Platform&#39;s Workplace Safety and Health Institute challenge — asked how a system could automatically detect these events, including near misses, and alert authorised personnel early enough to intervene.</dd></div>
-          <div><dt>My role</dt><dd>I worked in a team of four. My responsibility was the detection model — turning the labelled recordings we collected into a classifier that could tell seven worker states apart, and then establishing how well it actually performed. I also wrote and presented the project methodology and the sensing-to-storage section of our assessment, and prepared the technical Q&amp;A for it.</dd></div>
-          <div><dt>Result</dt><dd>The model reached 94.9% accuracy and an F1 of 0.949 under 5-fold cross-validation split by recording, so windows from one recording never leaked between training and testing.</dd></div>
-        </dl>
-
-        <div class="chips">
-          <span class="chip chip-sm">Python</span><span class="chip chip-sm">scikit-learn</span><span class="chip chip-sm">Random Forest</span><span class="chip chip-sm">Feature Engineering</span><span class="chip chip-sm">Model Evaluation</span><span class="chip chip-sm">Time-Series Data</span>
-        </div>
-        <a class="btn btn-primary btn-sm" href="eg2a17-data-engineering.html">Read the case study</a>
-      </div>
-    </article>
-    
-    <article class="project-row reveal">
-      <a class="row-cover" href="rfid-access-control.html">
-        <img src="p2-cover.jpg" alt="Multi-Mode Door Access Control System"
-             onerror="this.parentNode.classList.add('cover-missing');this.remove();">
-        <span class="cover-fallback">02</span>
-      </a>
-      <div class="row-body">
-        <p class="project-context">EG2A13 Sensor Data Collection &amp; Analysis · Nanyang Polytechnic &nbsp;·&nbsp; 3 – 9 August 2026</p>
-        <h2><a href="rfid-access-control.html">Multi-Mode Door Access Control System</a></h2>
-        <p class="project-summary">A door access system with three independent ways in — PIN keypad, RFID card and manual override — where every outcome is confirmed by a specific combination of screen text, LED colour, tone sequence and relay state.</p>
-
-        <dl class="mini-facts">
-          <div><dt>Problem</dt><dd>The task was to build a working access-control system on an M5Stack Fire microcontroller: it had to accept a PIN typed on a keypad, recognise registered RFID cards while rejecting unregistered ones, allow a supervisor to open and close the door manually, and drive a relay that stands in for the door lock.</dd></div>
-          <div><dt>My role</dt><dd>I worked alone on this, from wiring the modules through to the finished firmware — the RFID reader, keypad, dual-button module, relay bar and the I²C expansion hub that lets them share a single port.</dd></div>
-          <div><dt>Result</dt><dd>Delivered a working system with three independent access paths — PIN, RFID and manual override — each with its own correct feedback sequence.</dd></div>
-        </dl>
-
-        <div class="chips">
-          <span class="chip chip-sm">MicroPython</span><span class="chip chip-sm">M5Stack</span><span class="chip chip-sm">RFID / NFC</span><span class="chip chip-sm">I²C</span><span class="chip chip-sm">Embedded Systems</span><span class="chip chip-sm">Sensors &amp; Actuators</span>
-        </div>
-        <a class="btn btn-primary btn-sm" href="rfid-access-control.html">Read the case study</a>
-      </div>
-    </article>
-    
-    <article class="project-row reveal">
+    <div class="group">
+      <h2 class="group-title">Things I run</h2>
+      <p class="group-sub">Businesses with real customers.</p>
+      
+    <article class="project-row">
       <a class="row-cover" href="cross-border-buying-service.html">
         <img src="p3-cover.jpg" alt="Singapore Finds — A Cross-Border Buying Service I Run"
              onerror="this.parentNode.classList.add('cover-missing');this.remove();">
-        <span class="cover-fallback">03</span>
+        
       </a>
       <div class="row-body">
-        <p class="project-context">Self-initiated · Freelance &nbsp;·&nbsp; 2025 – present</p>
+        <p class="project-context">Self-initiated · Freelance, 2025 – present</p>
         <h2><a href="cross-border-buying-service.html">Singapore Finds — A Cross-Border Buying Service I Run</a></h2>
         <p class="project-summary">A buying service that sources Singapore-exclusive anime merchandise for customers in China — I handle sourcing, pricing, packing and delivery, and built the catalogue website and the order system that keep it running as volume grew.</p>
 
@@ -144,7 +97,111 @@
         <a class="btn btn-primary btn-sm" href="cross-border-buying-service.html">Read the case study</a>
       </div>
     </article>
-    
+      
+    <article class="project-row">
+      <a class="row-cover" href="alibaba-titanium-storefront.html">
+        <img src="p5-cover.jpg" alt="YUBEI Pure Titanium — An Alibaba.com Export Store I Run"
+             onerror="this.parentNode.classList.add('cover-missing');this.remove();">
+        
+      </a>
+      <div class="row-body">
+        <p class="project-context">Alibaba.com · B2B export, Aug 2026 – present</p>
+        <h2><a href="alibaba-titanium-storefront.html">YUBEI Pure Titanium — An Alibaba.com Export Store I Run</a></h2>
+        <p class="project-summary">I opened and run YUBEI, an Alibaba.com storefront selling pure-titanium cookware and drinkware, registered under my mother&#39;s company in Changsha. The store design, every product page and all of the English copy are my work. Since August it has received 97 buyer enquiries and closed 3 orders, mainly with buyers from Europe, North America and the Middle East.</p>
+
+        <dl class="mini-facts">
+          <div><dt>Problem</dt><dd>YUBEI makes pure-titanium products — cookware, tableware, drinkware and outdoor gear, including custom orders. Alibaba.com puts that range in front of trade buyers all over the world, but those buyers are comparing hundreds of suppliers and cannot touch the product before they ask for a quote.</dd></div>
+          <div><dt>My role</dt><dd>I opened the store in August 2026, registered under my mother&#39;s company, Changsha Yubei Technology. I built it from scratch: the banner and layout, the product categories, every product listing and every English product description.</dd></div>
+          <div><dt>Result</dt><dd>97 buyer enquiries since the store opened in August 2026.</dd></div>
+        </dl>
+
+        <div class="chips">
+          <span class="chip chip-sm">Alibaba.com</span><span class="chip chip-sm">B2B Export</span><span class="chip chip-sm">Store Design</span><span class="chip chip-sm">English Copywriting</span><span class="chip chip-sm">Buyer Communication</span><span class="chip chip-sm">Store Analytics</span>
+        </div>
+        <a class="btn btn-primary btn-sm" href="alibaba-titanium-storefront.html">Read the case study</a>
+      </div>
+    </article>
+      
+    <article class="project-row">
+      <a class="row-cover" href="3d-printing-commissions.html">
+        <img src="p4-cover.jpg" alt="3D Printing Commissions — Designing and Printing to Order"
+             onerror="this.parentNode.classList.add('cover-missing');this.remove();">
+        
+      </a>
+      <div class="row-body">
+        <p class="project-context">Self-initiated · Commission work, Mar 2026 – present</p>
+        <h2><a href="3d-printing-commissions.html">3D Printing Commissions — Designing and Printing to Order</a></h2>
+        <p class="project-summary">I design and print figurines, keychains, homeware and organisers on a Bambu Lab P2S and sell them as commissions, mainly through Xiaohongshu. I opened for orders in September 2026 and have completed 10 paid commissions since.</p>
+
+        <dl class="mini-facts">
+          <div><dt>Problem</dt><dd>I bought a Bambu Lab P2S in March 2026 to make things for myself. Once I started posting what I made, people began asking for their own pieces, and in September I opened for paid commissions.</dd></div>
+          <div><dt>My role</dt><dd>I run every part of it myself: talking to customers, designing the models, choosing materials and print settings, printing, removing supports and finishing, then photographing and delivering each piece.</dd></div>
+          <div><dt>Result</dt><dd>10 paid commissions since I opened for orders in September 2026.</dd></div>
+        </dl>
+
+        <div class="chips">
+          <span class="chip chip-sm">3D Modelling</span><span class="chip chip-sm">Bambu Lab P2S</span><span class="chip chip-sm">Slicing &amp; Print Settings</span><span class="chip chip-sm">Finishing</span><span class="chip chip-sm">Product Photography</span><span class="chip chip-sm">Xiaohongshu Marketing</span>
+        </div>
+        <a class="btn btn-primary btn-sm" href="3d-printing-commissions.html">Read the case study</a>
+      </div>
+    </article>
+      
+      
+    </div>
+
+    <div class="group">
+      <h2 class="group-title">Built at school</h2>
+      <p class="group-sub">Coursework from the Diploma in AI &amp; Data Engineering.</p>
+      
+    <article class="project-row">
+      <a class="row-cover" href="eg2a17-data-engineering.html">
+        <img src="p1-cover.jpg" alt="SiteGuard — Wearable Safety Monitoring for Construction Sites"
+             onerror="this.parentNode.classList.add('cover-missing');this.remove();">
+        
+      </a>
+      <div class="row-body">
+        <p class="project-context">EG2A17 Data Engineering Project · Nanyang Polytechnic, Jun – Aug 2026</p>
+        <h2><a href="eg2a17-data-engineering.html">SiteGuard — Wearable Safety Monitoring for Construction Sites</a></h2>
+        <p class="project-summary">A wearable sensor system that detects falls from height, slip-trip-falls and near misses on a construction site, and puts each worker&#39;s live status in front of a supervisor within seconds of an incident.</p>
+
+        <dl class="mini-facts">
+          <div><dt>Problem</dt><dd>Falls from height and slip-trip-falls remain the leading causes of injury in Singapore&#39;s construction sector. Our brief — adapted from the IMDA Open Innovation Platform&#39;s Workplace Safety and Health Institute challenge — asked how a system could automatically detect these events, including near misses, and alert authorised personnel early enough to intervene.</dd></div>
+          <div><dt>My role</dt><dd>I worked in a team of four. My responsibility was the detection model — turning the labelled recordings we collected into a classifier that could tell seven worker states apart, and then establishing how well it actually performed. I also wrote and presented the project methodology and the sensing-to-storage section of our assessment, and prepared the technical Q&amp;A for it.</dd></div>
+          <div><dt>Result</dt><dd>The model reached 94.9% accuracy and an F1 of 0.949 under 5-fold cross-validation split by recording, so windows from one recording never leaked between training and testing.</dd></div>
+        </dl>
+
+        <div class="chips">
+          <span class="chip chip-sm">Python</span><span class="chip chip-sm">scikit-learn</span><span class="chip chip-sm">Random Forest</span><span class="chip chip-sm">Feature Engineering</span><span class="chip chip-sm">Model Evaluation</span><span class="chip chip-sm">Time-Series Data</span>
+        </div>
+        <a class="btn btn-primary btn-sm" href="eg2a17-data-engineering.html">Read the case study</a>
+      </div>
+    </article>
+      
+    <article class="project-row">
+      <a class="row-cover" href="rfid-access-control.html">
+        <img src="p2-cover.jpg" alt="Multi-Mode Door Access Control System"
+             onerror="this.parentNode.classList.add('cover-missing');this.remove();">
+        
+      </a>
+      <div class="row-body">
+        <p class="project-context">EG2A13 Sensor Data Collection &amp; Analysis · Nanyang Polytechnic, 3 – 9 August 2026</p>
+        <h2><a href="rfid-access-control.html">Multi-Mode Door Access Control System</a></h2>
+        <p class="project-summary">A door access system with three independent ways in — PIN keypad, RFID card and manual override — where every outcome is confirmed by a specific combination of screen text, LED colour, tone sequence and relay state.</p>
+
+        <dl class="mini-facts">
+          <div><dt>Problem</dt><dd>The task was to build a working access-control system on an M5Stack Fire microcontroller: it had to accept a PIN typed on a keypad, recognise registered RFID cards while rejecting unregistered ones, allow a supervisor to open and close the door manually, and drive a relay that stands in for the door lock.</dd></div>
+          <div><dt>My role</dt><dd>I worked alone on this, from wiring the modules through to the finished firmware — the RFID reader, keypad, dual-button module, relay bar and the I²C expansion hub that lets them share a single port.</dd></div>
+          <div><dt>Result</dt><dd>Delivered a working system with three independent access paths — PIN, RFID and manual override — each with its own correct feedback sequence.</dd></div>
+        </dl>
+
+        <div class="chips">
+          <span class="chip chip-sm">MicroPython</span><span class="chip chip-sm">M5Stack</span><span class="chip chip-sm">RFID / NFC</span><span class="chip chip-sm">I²C</span><span class="chip chip-sm">Embedded Systems</span><span class="chip chip-sm">Sensors &amp; Actuators</span>
+        </div>
+        <a class="btn btn-primary btn-sm" href="rfid-access-control.html">Read the case study</a>
+      </div>
+    </article>
+      
+    </div>
   </div>
 </section>
 
@@ -161,13 +218,13 @@
     <div class="footer-col">
       <h4>Navigate</h4>
       <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
+      <a href="projects.html">Work</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </div>
 
     <div class="footer-col">
-      <h4>Find me online</h4>
+      <h4>Elsewhere</h4>
       
       <a href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
       
@@ -178,8 +235,8 @@
     </div>
   </div>
   <div class="wrap footer-base">
-    <span>&copy; 2026 Yang He. Built with Python &amp; Flask.</span>
-    <span>Open to internships · AY2027/28</span>
+    <span>&copy; 2026 Yang He. Designed and built by me.</span>
+    <span>Open to internship offers for 2027</span>
   </div>
 </footer>
 

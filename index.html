@@ -9,10 +9,10 @@
 <meta property="og:title" content="Yang He — Digital Portfolio">
 <meta property="og:description" content="AI &amp; Data Engineering Student @ Nanyang Polytechnic">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=1794732485">
+<link rel="stylesheet" href="theme.css?v=1794732485">
+<meta name="theme-color" content="#1f4d43">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -32,7 +32,7 @@
 
     <nav class="site-nav" id="siteNav">
       <a href="index.html"     class="active">Home</a>
-      <a href="projects.html" class="">Projects</a>
+      <a href="projects.html" class="">Work</a>
       <a href="about.html"    class="">About</a>
       <a href="contact.html"  class="">Contact</a>
       <span class="nav-sep"></span>
@@ -58,253 +58,226 @@
 <main id="main">
 
 
-<!-- ================= HERO ================= -->
-<section class="hero hero-photo-bg">
-  <div class="hero-media-bg"
-       style="background-image:url('hero.jpg')"
-       role="img" aria-label="Portrait of Yang He"></div>
+<!-- ================= HERO: the cutting mat ================= -->
+<section class="mat" aria-labelledby="heroName">
+  <div class="mat-ruler" aria-hidden="true">
+    <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+  </div>
 
-  <div class="wrap hero-inner">
-    <div class="hero-text reveal">
-      <p class="eyebrow">Singapore &nbsp;·&nbsp; Open to internships</p>
-      <h1>Hello, I'm <span class="hl">Yang He</span>.</h1>
-      <p class="hero-role">AI &amp; Data Engineering Student @ Nanyang Polytechnic</p>
-      <p class="hero-tagline">I turn messy, real-world data into clean pipelines, clear dashboards and decisions people can act on.</p>
-
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="projects.html">View my projects</a>
-        <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+  <div class="wrap mat-grid">
+    <div class="mat-text">
+      <p class="mat-where">Based in Singapore, open to internships</p>
+      <h1 class="mat-name" id="heroName">Yang He</h1>
+      <p class="mat-line">I make things, sell them, and use data to run them better.</p>
+      <p class="mat-sub">
+        AI &amp; Data Engineering student at Nanyang Polytechnic. Outside class I run a
+        cross-border buying service, an Alibaba.com storefront and a small
+        3D printing commission business.
+      </p>
+      <div class="mat-actions">
+        <a class="btn btn-tape" href="#work">See what I run</a>
         
-        <a class="btn btn-ghost" href="Yang_He_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn btn-outline-light" href="Yang_He_CV.pdf" target="_blank" rel="noopener">Download CV</a>
         
       </div>
-
-      <!-- 评分标准要求：突出显示专业/社交网络链接 -->
-      <div class="hero-links">
+      <div class="mat-links">
         
-        <a class="pill" href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">
-          <span class="pill-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13M7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0"/></svg></span>
-          <span>LinkedIn</span>
+        <a href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">
+          <span class="mat-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13M7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0"/></svg></span>LinkedIn
         </a>
         
-        <a class="pill" href="https://github.com/yanghe25114785" target="_blank" rel="noopener">
-          <span class="pill-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>
-          <span>GitHub</span>
+        <a href="https://github.com/yanghe25114785" target="_blank" rel="noopener">
+          <span class="mat-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>GitHub
         </a>
         
-        <a class="pill" href="mailto:yanghe2508@qq.com" target="_blank" rel="noopener">
-          <span class="pill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
-          <span>Email</span>
+        <a href="mailto:yanghe2508@qq.com" target="_blank" rel="noopener">
+          <span class="mat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>Email
         </a>
         
       </div>
     </div>
 
+    <figure class="pinned">
+      <img src="portrait-sq.jpg" alt="Portrait of Yang He" width="640" height="640">
+      <span class="tape tape-a" aria-hidden="true"></span>
+      <span class="tape tape-b" aria-hidden="true"></span>
+    </figure>
   </div>
-</section>
 
-<!-- ================= HIGHLIGHTS ================= -->
-<section class="stats">
-  <div class="wrap stats-grid">
-    
-    <div class="stat reveal">
-      <span class="stat-num">94.9%</span>
-      <span class="stat-label">Model accuracy</span>
-      <span class="stat-note">SiteGuard fall detection, F1 0.949</span>
-    </div>
-    
-    <div class="stat reveal">
-      <span class="stat-num">123</span>
-      <span class="stat-label">Orders fulfilled</span>
-      <span class="stat-note">Singapore Finds, about 3,700 items</span>
-    </div>
-    
-    <div class="stat reveal">
-      <span class="stat-num">3</span>
-      <span class="stat-label">Robotics first prizes</span>
-      <span class="stat-note">Botball &amp; ROBORAVE, as team leader</span>
-    </div>
-    
-    <div class="stat reveal">
-      <span class="stat-num">100+</span>
-      <span class="stat-label">Volunteer hours</span>
-      <span class="stat-note">Eldercare &amp; community service</span>
-    </div>
-    
-  </div>
-</section>
-
-<!-- ================= LINKS BAR ================= -->
-<section class="linkbar">
+  
   <div class="wrap">
-    <h2 class="linkbar-title">Find me on</h2>
-    <div class="linkbar-grid">
+    <dl class="spec">
       
-      <a class="linkcard" href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">
-        <span class="linkcard-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13M7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0"/></svg></span>
-        <span class="linkcard-body">
-          <strong>LinkedIn</strong>
-          <em>linkedin.com/in/yangheNYP</em>
-          <small>Professional profile, education and endorsements</small>
-        </span>
-        <span class="linkcard-arrow">&nearr;</span>
-      </a>
+      <div class="spec-item">
+        <dt>Buying-service orders</dt>
+        <dd><strong>123</strong><span>Singapore Finds, about 3,700 items</span></dd>
+      </div>
       
-      <a class="linkcard" href="https://github.com/yanghe25114785" target="_blank" rel="noopener">
-        <span class="linkcard-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></span>
-        <span class="linkcard-body">
-          <strong>GitHub</strong>
-          <em>github.com/yanghe25114785</em>
-          <small>Source code for every project shown on this site</small>
-        </span>
-        <span class="linkcard-arrow">&nearr;</span>
-      </a>
+      <div class="spec-item">
+        <dt>Export enquiries</dt>
+        <dd><strong>97</strong><span>Alibaba.com store, 3 orders closed</span></dd>
+      </div>
       
-      <a class="linkcard" href="mailto:yanghe2508@qq.com" target="_blank" rel="noopener">
-        <span class="linkcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
-        <span class="linkcard-body">
-          <strong>Email</strong>
-          <em>yanghe2508@qq.com</em>
-          <small>The fastest way to reach me</small>
-        </span>
-        <span class="linkcard-arrow">&nearr;</span>
-      </a>
+      <div class="spec-item">
+        <dt>3D print commissions</dt>
+        <dd><strong>10</strong><span>Since opening in September</span></dd>
+      </div>
       
-    </div>
+      <div class="spec-item">
+        <dt>Model accuracy</dt>
+        <dd><strong>94.9%</strong><span>SiteGuard fall detection</span></dd>
+      </div>
+      
+    </dl>
   </div>
+  
 </section>
 
-<!-- ================= ABOUT SNAPSHOT ================= -->
-<section class="section">
-  <div class="wrap two-col">
-    <div class="reveal">
-      <p class="eyebrow">About me</p>
-      <h2 class="section-title">Short version</h2>
-      
-      <p class="lead">I am a Year 2 student in the Diploma in AI &amp; Data Engineering at Nanyang Polytechnic. My interest sits at the point where raw data becomes something a person can actually use — a forecast, a dashboard, a decision.</p>
-      
-      <p class="lead">Across coursework and personal projects I have built end-to-end data pipelines in Python, cleaned and modelled datasets with pandas and SQL, and presented findings to non-technical audiences. I care as much about explaining a result clearly as about getting the result.</p>
-      
-      <a class="textlink" href="about.html">Read the longer version &rarr;</a>
-    </div>
-
-    <div class="skills reveal">
-      
-      <div class="skill-group">
-        <h4>Programming</h4>
-        <div class="chips">
-          <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span><span class="chip">MicroPython</span>
-        </div>
-      </div>
-      
-      <div class="skill-group">
-        <h4>Data &amp; ML</h4>
-        <div class="chips">
-          <span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span><span class="chip">Matplotlib</span><span class="chip">Power BI</span>
-        </div>
-      </div>
-      
-      <div class="skill-group">
-        <h4>Engineering</h4>
-        <div class="chips">
-          <span class="chip">Flask</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Git &amp; GitHub</span><span class="chip">Linux CLI</span>
-        </div>
-      </div>
-      
-      <div class="skill-group">
-        <h4>IoT &amp; Embedded</h4>
-        <div class="chips">
-          <span class="chip">IMU sensors</span><span class="chip">RFID / NFC</span><span class="chip">I²C</span><span class="chip">M5Stack</span><span class="chip">Arduino</span>
-        </div>
-      </div>
-      
-      <div class="skill-group">
-        <h4>Ways of working</h4>
-        <div class="chips">
-          <span class="chip">Agile stand-ups</span><span class="chip">Technical writing</span><span class="chip">Data storytelling</span><span class="chip">Stakeholder demos</span>
-        </div>
-      </div>
-      
-    </div>
-  </div>
-</section>
-
-<!-- ================= PROJECTS ================= -->
-<section class="section section-alt">
+<!-- ================= THINGS I RUN ================= -->
+<section class="section bench" id="work">
   <div class="wrap">
-    <p class="eyebrow">Selected work</p>
-    <h2 class="section-title">Three projects, explained end to end</h2>
-    <p class="section-sub">
-      Every project below is documented across four areas: the problem or client
-      brief, my role and solution, how I worked, and the results achieved.
-    </p>
+    <header class="sec-head">
+      <h2>Things I run</h2>
+      <p>Real customers and real money, plus the tools I built so I could keep up with them.</p>
+    </header>
 
-    <div class="project-grid">
+    
+    <article class="venture-lead">
+      <a class="venture-photo" href="cross-border-buying-service.html" tabindex="-1" aria-hidden="true">
+        <img src="p3-cover.jpg" alt="" loading="lazy">
+      </a>
+      <div class="venture-body">
+        <p class="label-tape">123 orders, about ¥197,000</p>
+        <h3><a href="cross-border-buying-service.html">Singapore Finds — A Cross-Border Buying Service I Run</a></h3>
+        <p>A buying service that sources Singapore-exclusive anime merchandise for customers in China — I handle sourcing, pricing, packing and delivery, and built the catalogue website and the order system that keep it running as volume grew.</p>
+        <ul class="tags"><li>HTML / CSS / JavaScript</li><li>REST APIs</li><li>Spreadsheet Modelling</li><li>Pricing &amp; Costing</li><li>Operations</li><li>Customer Service</li></ul>
+        <a class="readmore" href="cross-border-buying-service.html">Read how I run it</a>
+      </div>
+    </article>
+    
+    <article class="venture-lead">
+      <a class="venture-photo" href="alibaba-titanium-storefront.html" tabindex="-1" aria-hidden="true">
+        <img src="p5-cover.jpg" alt="" loading="lazy">
+      </a>
+      <div class="venture-body">
+        <p class="label-tape">97 enquiries, 3 export orders</p>
+        <h3><a href="alibaba-titanium-storefront.html">YUBEI Pure Titanium — An Alibaba.com Export Store I Run</a></h3>
+        <p>I opened and run YUBEI, an Alibaba.com storefront selling pure-titanium cookware and drinkware, registered under my mother&#39;s company in Changsha. The store design, every product page and all of the English copy are my work. Since August it has received 97 buyer enquiries and closed 3 orders, mainly with buyers from Europe, North America and the Middle East.</p>
+        <ul class="tags"><li>Alibaba.com</li><li>B2B Export</li><li>Store Design</li><li>English Copywriting</li><li>Buyer Communication</li><li>Store Analytics</li></ul>
+        <a class="readmore" href="alibaba-titanium-storefront.html">Read how I run it</a>
+      </div>
+    </article>
+    
+    <article class="venture-lead">
+      <a class="venture-photo" href="3d-printing-commissions.html" tabindex="-1" aria-hidden="true">
+        <img src="p4-cover.jpg" alt="" loading="lazy">
+      </a>
+      <div class="venture-body">
+        <p class="label-tape">10 commissions since September</p>
+        <h3><a href="3d-printing-commissions.html">3D Printing Commissions — Designing and Printing to Order</a></h3>
+        <p>I design and print figurines, keychains, homeware and organisers on a Bambu Lab P2S and sell them as commissions, mainly through Xiaohongshu. I opened for orders in September 2026 and have completed 10 paid commissions since.</p>
+        <ul class="tags"><li>3D Modelling</li><li>Bambu Lab P2S</li><li>Slicing &amp; Print Settings</li><li>Finishing</li><li>Product Photography</li><li>Xiaohongshu Marketing</li></ul>
+        <a class="readmore" href="3d-printing-commissions.html">Read how I run it</a>
+      </div>
+    </article>
+    
+
+    
+  </div>
+</section>
+
+<!-- ================= BUILT AT SCHOOL ================= -->
+<section class="section school">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2>Built at school</h2>
+      <p>Coursework from the Diploma in AI &amp; Data Engineering, each written up as a full case study.</p>
+    </header>
+    <div class="school-grid">
       
-      <article class="project-card reveal">
-        <a class="project-cover" href="eg2a17-data-engineering.html">
-          <img src="p1-cover.jpg" alt="SiteGuard — Wearable Safety Monitoring for Construction Sites"
-               onerror="this.parentNode.classList.add('cover-missing');this.remove();">
-          <span class="cover-fallback">01</span>
+      <article class="school-card">
+        <a class="school-photo" href="eg2a17-data-engineering.html" tabindex="-1" aria-hidden="true">
+          <img src="p1-cover.jpg" alt="" loading="lazy">
         </a>
-        <div class="project-body">
-          <p class="project-context">EG2A17 Data Engineering Project · Nanyang Polytechnic</p>
+        <div class="school-body">
+          <p class="school-context">EG2A17 Data Engineering Project · Nanyang Polytechnic</p>
           <h3><a href="eg2a17-data-engineering.html">SiteGuard — Wearable Safety Monitoring for Construction Sites</a></h3>
-          <p class="project-summary">A wearable sensor system that detects falls from height, slip-trip-falls and near misses on a construction site, and puts each worker&#39;s live status in front of a supervisor within seconds of an incident.</p>
-          <div class="chips">
-            <span class="chip chip-sm">Python</span><span class="chip chip-sm">scikit-learn</span><span class="chip chip-sm">Random Forest</span><span class="chip chip-sm">Feature Engineering</span><span class="chip chip-sm">Model Evaluation</span><span class="chip chip-sm">Time-Series Data</span>
-          </div>
-          <a class="textlink" href="eg2a17-data-engineering.html">Read the full case study &rarr;</a>
+          <p>A wearable sensor system that detects falls from height, slip-trip-falls and near misses on a construction site, and puts each worker&#39;s live status in front of a supervisor within seconds of an incident.</p>
+          <p class="school-stat">94.9% accuracy</p>
+          <a class="readmore" href="eg2a17-data-engineering.html">Read the case study</a>
         </div>
       </article>
       
-      <article class="project-card reveal">
-        <a class="project-cover" href="rfid-access-control.html">
-          <img src="p2-cover.jpg" alt="Multi-Mode Door Access Control System"
-               onerror="this.parentNode.classList.add('cover-missing');this.remove();">
-          <span class="cover-fallback">02</span>
+      <article class="school-card">
+        <a class="school-photo" href="rfid-access-control.html" tabindex="-1" aria-hidden="true">
+          <img src="p2-cover.jpg" alt="" loading="lazy">
         </a>
-        <div class="project-body">
-          <p class="project-context">EG2A13 Sensor Data Collection &amp; Analysis · Nanyang Polytechnic</p>
+        <div class="school-body">
+          <p class="school-context">EG2A13 Sensor Data Collection &amp; Analysis · Nanyang Polytechnic</p>
           <h3><a href="rfid-access-control.html">Multi-Mode Door Access Control System</a></h3>
-          <p class="project-summary">A door access system with three independent ways in — PIN keypad, RFID card and manual override — where every outcome is confirmed by a specific combination of screen text, LED colour, tone sequence and relay state.</p>
-          <div class="chips">
-            <span class="chip chip-sm">MicroPython</span><span class="chip chip-sm">M5Stack</span><span class="chip chip-sm">RFID / NFC</span><span class="chip chip-sm">I²C</span><span class="chip chip-sm">Embedded Systems</span><span class="chip chip-sm">Sensors &amp; Actuators</span>
-          </div>
-          <a class="textlink" href="rfid-access-control.html">Read the full case study &rarr;</a>
+          <p>A door access system with three independent ways in — PIN keypad, RFID card and manual override — where every outcome is confirmed by a specific combination of screen text, LED colour, tone sequence and relay state.</p>
+          <p class="school-stat">3 ways to unlock</p>
+          <a class="readmore" href="rfid-access-control.html">Read the case study</a>
         </div>
       </article>
       
-      <article class="project-card reveal">
-        <a class="project-cover" href="cross-border-buying-service.html">
-          <img src="p3-cover.jpg" alt="Singapore Finds — A Cross-Border Buying Service I Run"
-               onerror="this.parentNode.classList.add('cover-missing');this.remove();">
-          <span class="cover-fallback">03</span>
-        </a>
-        <div class="project-body">
-          <p class="project-context">Self-initiated · Freelance</p>
-          <h3><a href="cross-border-buying-service.html">Singapore Finds — A Cross-Border Buying Service I Run</a></h3>
-          <p class="project-summary">A buying service that sources Singapore-exclusive anime merchandise for customers in China — I handle sourcing, pricing, packing and delivery, and built the catalogue website and the order system that keep it running as volume grew.</p>
-          <div class="chips">
-            <span class="chip chip-sm">HTML / CSS / JavaScript</span><span class="chip chip-sm">REST APIs</span><span class="chip chip-sm">Spreadsheet Modelling</span><span class="chip chip-sm">Pricing &amp; Costing</span><span class="chip chip-sm">Operations</span><span class="chip chip-sm">Customer Service</span>
-          </div>
-          <a class="textlink" href="cross-border-buying-service.html">Read the full case study &rarr;</a>
-        </div>
-      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOOLBOX ================= -->
+<section class="section toolbox">
+  <div class="wrap toolbox-grid">
+    <header class="sec-head">
+      <h2>My toolbox</h2>
+      <p>What I reach for, in class and in the business.</p>
+      <a class="readmore" href="about.html">More about me</a>
+    </header>
+    <div class="pegboard">
+      
+      <div class="peg-group">
+        <h4>Programming</h4>
+        <ul class="tags tags-peg"><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML / CSS</li><li>MicroPython</li></ul>
+      </div>
+      
+      <div class="peg-group">
+        <h4>Data &amp; ML</h4>
+        <ul class="tags tags-peg"><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>Matplotlib</li><li>Power BI</li></ul>
+      </div>
+      
+      <div class="peg-group">
+        <h4>Engineering</h4>
+        <ul class="tags tags-peg"><li>Flask</li><li>REST APIs</li><li>PostgreSQL</li><li>MySQL</li><li>Git &amp; GitHub</li><li>Linux CLI</li></ul>
+      </div>
+      
+      <div class="peg-group">
+        <h4>IoT &amp; Embedded</h4>
+        <ul class="tags tags-peg"><li>IMU sensors</li><li>RFID / NFC</li><li>I²C</li><li>M5Stack</li><li>Arduino</li></ul>
+      </div>
+      
+      <div class="peg-group">
+        <h4>Making</h4>
+        <ul class="tags tags-peg"><li>3D modelling</li><li>Bambu Lab P2S</li><li>Slicing &amp; print settings</li><li>Finishing</li></ul>
+      </div>
+      
+      <div class="peg-group">
+        <h4>Business</h4>
+        <ul class="tags tags-peg"><li>Alibaba.com</li><li>Xiaohongshu</li><li>Pricing &amp; costing</li><li>English copywriting</li><li>Customer service</li></ul>
+      </div>
       
     </div>
   </div>
 </section>
 
 <!-- ================= CTA ================= -->
-<section class="cta">
-  <div class="wrap cta-inner reveal">
-    <h2>Let's build something with data.</h2>
-    <p>I'm looking for an internship where I can work on real pipelines and real users.</p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="mailto:yanghe2508@qq.com">Email me</a>
+<section class="cta-mat">
+  <div class="wrap cta-mat-inner">
+    <h2>Got an internship or a build in mind?</h2>
+    <p>I reply fastest by email.</p>
+    <div class="mat-actions">
+      <a class="btn btn-tape" href="mailto:yanghe2508@qq.com">Email me</a>
       
-      <a class="btn btn-ghost btn-ghost-light" href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn btn-outline-light" href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">Connect on LinkedIn</a>
       
     </div>
   </div>
@@ -324,13 +297,13 @@
     <div class="footer-col">
       <h4>Navigate</h4>
       <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
+      <a href="projects.html">Work</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
     </div>
 
     <div class="footer-col">
-      <h4>Find me online</h4>
+      <h4>Elsewhere</h4>
       
       <a href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
       
@@ -341,8 +314,8 @@
     </div>
   </div>
   <div class="wrap footer-base">
-    <span>&copy; 2026 Yang He. Built with Python &amp; Flask.</span>
-    <span>Open to internships · AY2027/28</span>
+    <span>&copy; 2026 Yang He. Designed and built by me.</span>
+    <span>Open to internship offers for 2027</span>
   </div>
 </footer>
 
