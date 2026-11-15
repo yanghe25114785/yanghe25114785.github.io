@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Mode Door Access Control System — Yang He</title>
+<meta name="description" content="A door access system with three independent ways in — PIN keypad, RFID card and manual override — where every outcome is confirmed by a specific combination of screen text, LED colour, tone sequence and relay state.">
+<meta name="author" content="Yang He">
+<meta property="og:title" content="Yang He — Digital Portfolio">
+<meta property="og:description" content="AI &amp; Data Engineering Student @ Nanyang Polytechnic">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../static/css/style.css?v=1794732485">
+<link rel="icon" href="../../static/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../">
+      <span class="brand-mark">YH</span>
+      <span class="brand-name">Yang He</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav">
+      <a href="../../"     class="">Home</a>
+      <a href="../../projects/" class="active">Projects</a>
+      <a href="../../about/"    class="">About</a>
+      <a href="../../contact/"  class="">Contact</a>
+      <span class="nav-sep"></span>
+      
+        
+        <a class="nav-icon" href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13M7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0"/></svg>
+        </a>
+        
+      
+        
+        <a class="nav-icon" href="https://github.com/yanghe25114785" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        
+      
+        
+      
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="page-head page-head-project">
+  <div class="wrap">
+    <a class="backlink" href="../../projects/">&larr; All projects</a>
+    <p class="eyebrow">EG2A13 Sensor Data Collection &amp; Analysis · Nanyang Polytechnic</p>
+    <h1>Multi-Mode Door Access Control System</h1>
+    <p class="page-sub">An embedded security system on the M5Stack Fire, written in MicroPython</p>
+
+    <ul class="meta-strip">
+      <li><span>Timeframe</span><strong>3 – 9 August 2026</strong></li>
+      <li><span>Team</span><strong>Individual project</strong></li>
+      <li><span>Focus</span><strong>MicroPython · M5Stack · RFID / NFC · I²C · Embedded Systems · Sensors &amp; Actuators</strong></li>
+    </ul>
+
+    
+  </div>
+</section>
+
+<!-- Hero media -->
+
+<section class="wrap">
+  <figure class="hero-media reveal"
+          >
+
+    
+    <img class="cs-slide is-active"
+         src="../../static/img/projects/p2-cover.jpg"
+         alt="The full bench: M5Stack Fire, PaHub I²C expansion, RFID reader, keypad, relay bar"
+          decoding="async"
+         onerror="this.parentNode.classList.add('cover-missing');this.remove();">
+    
+
+    <span class="cover-fallback cover-fallback-lg">Add cover image:<br>static/img/projects/p2-cover.jpg</span>
+
+    
+  </figure>
+</section>
+
+<section class="section">
+  <div class="wrap case-layout">
+
+    <!-- Sticky contents -->
+    <aside class="case-toc">
+      <p class="toc-title">On this page</p>
+      <a href="#scope">1. Project scope &amp; problem</a>
+      <a href="#role">2. My role &amp; solution</a>
+      <a href="#process">3. My work process</a>
+      <a href="#outcome">4. Outcome &amp; results</a>
+      <a href="#media">5. Visuals &amp; video</a>
+      <a href="#learned">6. What I learned</a>
+    </aside>
+
+    <div class="case-body">
+
+      <!-- 1 -->
+      <div class="case-block reveal" id="scope">
+        <span class="case-num">01</span>
+        <h2>Project scope &amp; the client's problem</h2>
+        <p>The task was to build a working access-control system on an M5Stack Fire microcontroller: it had to accept a PIN typed on a keypad, recognise registered RFID cards while rejecting unregistered ones, allow a supervisor to open and close the door manually, and drive a relay that stands in for the door lock.</p><p>What made it demanding was the precision of the specification. Every response was defined exactly — which relay channel, which LED colour, which tone frequency, for how many milliseconds, at what volume, repeated how many times. A system that opened the door correctly but sounded the wrong tone was still wrong. The hardware was fixed too, with each module assigned to a specific port, so the design had to work within that wiring rather than around it.</p>
+      </div>
+
+      <!-- 2 -->
+      <div class="case-block reveal" id="role">
+        <span class="case-num">02</span>
+        <h2>My role &amp; the solution</h2>
+        <p>I worked alone on this, from wiring the modules through to the finished firmware — the RFID reader, keypad, dual-button module, relay bar and the I²C expansion hub that lets them share a single port.</p><p>I structured the firmware around two complementary patterns rather than one big loop. The physical buttons are handled by event callbacks registered on the hardware, so a press is serviced immediately no matter where the main loop is; the keypad and RFID reader are polled inside the loop, where the timing is predictable. Registered cards live in a dictionary keyed by UID, so identifying a person is a lookup rather than a chain of comparisons, and adding a new card is one line. I also track the last UID seen and only act when it changes — without that, a card resting on the reader retriggers the door every cycle.</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="case-block reveal" id="process">
+        <span class="case-num">03</span>
+        <h2>My work process</h2>
+        <ol class="process">
+          
+          <li>
+            <h3>Plan the wiring around the I²C constraint</h3>
+            <p>The RFID reader, the keypad and the relay bar all communicate over I²C, and the board does not have a port for each. I routed them through a PaHub expansion hub on one port so they could share the bus without conflicting, and kept the dual-button module on a separate port since it is a simple digital input.</p>
+          </li>
+          
+          <li>
+            <h3>Build the PIN entry path</h3>
+            <p>The keypad returns one key at a time, so the loop distinguishes Enter, Escape and ordinary characters. Enter validates the entry and triggers the full success sequence — green LEDs, the specified two-tone pattern three times, relay on, then off. A wrong PIN gives a clearly different failure sequence in red, and Escape clears the buffer and returns the display to its prompt.</p>
+          </li>
+          
+          <li>
+            <h3>Add the manual override</h3>
+            <p>The red and blue buttons open and close the door directly, implemented as event-triggered callbacks so they respond instantly and independently of whatever the main loop is doing. Each has its own LED animation and tone signature, so an operator can tell by sound alone which action registered.</p>
+          </li>
+          
+          <li>
+            <h3>Add RFID identification and read/write</h3>
+            <p>The reader is polled for a card, the UID is read and checked against the registered dictionary. A known card shows the holder&#39;s name and opens the door; an unknown card is displayed as unregistered with a distinct rejection sequence and the relay stays shut. I also implemented block-level read and write to the card&#39;s memory on the two front-panel buttons, so data can be stored on the tag itself rather than only read from it.</p>
+          </li>
+          
+          <li>
+            <h3>Test each path against the specification</h3>
+            <p>I tested the three entry paths separately and then together — right and wrong PINs, registered and unregistered cards, both override buttons — checking each against the specified LED colour, tone pattern and relay behaviour, and recorded a demonstration of each one working.</p>
+          </li>
+          
+        </ol>
+      </div>
+
+      <!-- 4 -->
+      <div class="case-block reveal" id="outcome">
+        <span class="case-num">04</span>
+        <h2>Outcome &amp; results achieved</h2>
+        <ul class="outcome-list">
+          <li>Delivered a working system with three independent access paths — PIN, RFID and manual override — each with its own correct feedback sequence.</li><li>Registered and unregistered cards are handled distinctly: a known UID resolves to a name and opens the door, an unknown one is displayed as unregistered and the relay never actuates.</li><li>Implemented both directions of RFID communication, reading from and writing to a memory block on the tag rather than only reading its UID.</li><li>Verified every path against the specified LED colour, tone pattern and relay behaviour, and recorded each function on video as evidence that it works on real hardware rather than in simulation.</li>
+        </ul>
+      </div>
+
+      <!-- 5 media -->
+      
+      <div class="case-block reveal" id="media">
+        <span class="case-num">05</span>
+        <h2>Visuals &amp; video</h2>
+
+        
+
+        
+
+        
+        <div class="video-grid">
+          
+          <figure>
+            <video controls preload="metadata"
+                   src="../../static/video/p2-keypad.mp4">
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>PIN entry: a correct code opens the door with the specified green LED and tone sequence; a wrong code fails in red.</figcaption>
+          </figure>
+          
+          <figure>
+            <video controls preload="metadata"
+                   src="../../static/video/p2-rfid.mp4">
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>RFID: a registered tag resolves to a name and opens the door, an unregistered tag is rejected.</figcaption>
+          </figure>
+          
+          <figure>
+            <video controls preload="metadata"
+                   src="../../static/video/p2-buttons.mp4">
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>Manual override: the red and blue buttons open and close the door with distinct feedback.</figcaption>
+          </figure>
+          
+        </div>
+        
+
+        
+        <div class="gallery">
+          
+          <figure>
+            <button class="zoomable" type="button"
+                    data-zoom="../../static/img/projects/p2-1.jpg"
+                    data-cap="The full bench setup — M5Stack Fire, PaHub I²C expansion, RFID reader, keypad, dual-button module, four-channel relay bar, and the card and wristband tags used for testing."
+                    aria-label="放大查看：The full bench setup — M5Stack Fire, PaHub I²C expansion, RFID reader, keypad, dual-button module, four-channel relay bar, and the card and wristband tags used for testing.">
+              <img src="../../static/img/projects/p2-1.jpg" alt="The full bench setup — M5Stack Fire, PaHub I²C expansion, RFID reader, keypad, dual-button module, four-channel relay bar, and the card and wristband tags used for testing."
+                   loading="lazy" decoding="async">
+            </button>
+            <figcaption>The full bench setup — M5Stack Fire, PaHub I²C expansion, RFID reader, keypad, dual-button module, four-channel relay bar, and the card and wristband tags used for testing.</figcaption>
+          </figure>
+          
+        </div>
+        
+      </div>
+      
+
+      <!-- 6 -->
+      
+      <div class="case-block reveal" id="learned">
+        <span class="case-num">06</span>
+        <h2>What I learned</h2>
+        <blockquote class="pull">Working this close to the hardware taught me that a bug is not always in the logic. My first RFID attempt fired repeatedly because I was reacting to the card being present rather than to it arriving — the code was correct, my model of the sensor was not. Since then I check what a component actually reports before I write anything that reacts to it.</blockquote>
+      </div>
+      
+
+    </div>
+  </div>
+</section>
+
+<!-- Prev / next -->
+<section class="section section-alt">
+  <div class="wrap pager">
+    <a class="pager-item" href="../../projects/eg2a17-data-engineering/">
+      <span>&larr; Previous</span><strong>SiteGuard — Wearable Safety Monitoring for Construction Sites</strong>
+    </a>
+    <a class="pager-item pager-next" href="../../projects/cross-border-buying-service/">
+      <span>Next &rarr;</span><strong>Singapore Finds — A Cross-Border Buying Service I Run</strong>
+    </a>
+  </div>
+</section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <p class="footer-name">Yang He</p>
+      <p class="footer-tag">AI &amp; Data Engineering Student @ Nanyang Polytechnic</p>
+      <p class="footer-loc">Singapore</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <a href="../../">Home</a>
+      <a href="../../projects/">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Find me online</h4>
+      
+      <a href="https://www.linkedin.com/in/yangheNYP/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+      
+      <a href="https://github.com/yanghe25114785" target="_blank" rel="noopener">GitHub &nearr;</a>
+      
+      <a href="mailto:yanghe2508@qq.com" target="_blank" rel="noopener">Email &nearr;</a>
+      
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>&copy; 2026 Yang He. Built with Python &amp; Flask.</span>
+    <span>Open to internships · AY2027/28</span>
+  </div>
+</footer>
+
+<script src="../../static/js/main.js?v=1794732485"></script>
+</body>
+</html>
